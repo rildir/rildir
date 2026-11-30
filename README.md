@@ -31,9 +31,20 @@ There's no account and no tracking, and the extension makes no network requests 
 
 [Chrome Web Store](https://chromewebstore.google.com/detail/maiancbfenacpjnekhdeakfbacoalkid) · [Website](https://rildir.github.io/resize-extension/)
 
-### Also
+### CAPYTAN
 
-- CAPYTAN, a 2D roguelike I'm making with a friend in Godot
+[CAPYTAN](https://rildir.github.io/capytan/) is a 2D roguelike I'm making with a friend in Godot. You play as a capybara with an orange on her head, and the hotel she works at is full of ghosts. You only walk around. The animals in your team do the fighting.
+
+It's drawn like an old 1930s cartoon, black ink on cream paper.
+
+- 15 waves on each floor, and every fifth one is a boss
+- 16 animals to collect. Animals from the same group get stronger together
+- A shop between waves where you buy new animals and items
+- Every floor of the hotel is a different map, like the hot springs, the ballroom or the kitchen
+
+It runs in the browser, on a computer or a phone. A Steam demo is next.
+
+[Play it in the browser](https://rildir.github.io/capytan/)
 
 ### Say hi
 
