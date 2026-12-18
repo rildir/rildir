@@ -2,6 +2,14 @@ Hi, I'm Recep. Frontend developer from Turkey.
 
 At my day job I mostly write Angular and JavaScript. After work I build my own stuff.
 
+### Aurora Asistan
+
+Ask a company's records and its written rules a question in Turkish, and get the answer with the query or the quoted sentence behind it. It runs on your own computer with Ollama. The model only picks a plan or quotes a sentence, and code checks the rest. I measured it on question sets I wrote, and the README lists what it still gets wrong.
+
+![Aurora Asistan](https://raw.githubusercontent.com/rildir/aurora-asistan/main/docs/media/aurora-demo.gif)
+
+[GitHub](https://github.com/rildir/aurora-asistan)
+
 ### Ecelon Station
 
 A local control room for Claude Code. Each project gets its own team of agents and you can watch them work in a small 3D office. The part I care about most: it compares the code with the spec document. If the doc says something is done, a different agent has to prove it with real code or a test.
