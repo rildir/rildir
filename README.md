@@ -4,7 +4,7 @@ At my day job I mostly write Angular and JavaScript. After work I build my own s
 
 ### Aurora Asistan
 
-Ask a company's records and its written rules a question in Turkish, and get the answer with the query or the quoted sentence behind it. It runs on your own computer with Ollama. The model only picks a plan or quotes a sentence, and code checks the rest. I measured it on question sets I wrote, and the README lists what it still gets wrong.
+Ask a company's records and its written rules a question in Turkish, and get the answer with the query or the quoted sentence behind it. It runs on your own computer with Ollama. The model only picks a plan or quotes a sentence, and code checks the rest. I measured it on question sets I wrote, and the README lists what it still gets wrong. The clip below is in Turkish, same as the questions it answers.
 
 ![Aurora Asistan](https://raw.githubusercontent.com/rildir/aurora-asistan/main/docs/media/aurora-demo.gif)
 
