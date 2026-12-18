@@ -40,4 +40,4 @@ A 2D roguelike I'm making with a friend in Godot. You play as a capybara with an
 
 ### Say hi
 
-[ecelon.dev](https://ecelon.dev)
+[LinkedIn](https://www.linkedin.com/in/recep-ildir) · [ecelon.dev](https://ecelon.dev)
