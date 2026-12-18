@@ -1,24 +1,24 @@
-Hi, I'm Recep. Frontend developer from Turkey, and lately I build with language models too.
+Hi, I'm Recep. I'm a frontend developer in Bursa, Turkey.
 
-I've been writing Angular and TypeScript at work for more than three years, mostly ERP and reporting screens that people use all day. After work I build my own tools. The AI ones run on a laptop, and I measure them before I say they work.
+At work I write Angular and TypeScript, mostly ERP screens. I've been doing that for a bit over three years. In the evenings I build my own things, and this year most of them ended up with a language model somewhere inside.
 
-Angular, TypeScript, JavaScript, Python, FastAPI, SQL, Ollama, Docker, GitHub Actions
+Day to day I use Angular, TypeScript and plain JavaScript. For the AI projects it's Python, FastAPI, SQL and Docker.
 
 ### Aurora Asistan
 
-Ask a company's records and its written rules a question in plain words (it works in Turkish, the clip is translated). The answer comes back with the SQL query or the quoted sentence it stands on, so you can check it. Everything runs on your own computer with small local models.
+You type a question about a company in Turkish, something like "which store sold the most this month", and it answers from the database. Under the answer it shows the SQL it ran. I didn't want a number on the screen that nobody could check. If the question is about a company rule and not a number, you get the sentence from the document it came from.
 
-- The model never writes SQL. It picks a plan from a fixed list, and code checks the plan and builds the query.
-- 46 of 47 data questions answered right, and 140 of 141 questions sent down the right path. I wrote the question sets myself, and the README lists what it still gets wrong.
-- Python, FastAPI, SQLite, Ollama or any OpenAI-compatible server. Over 220 tests, strict mypy, CI, and it starts with one Docker command.
+The model is small and runs on my laptop with Ollama. It doesn't write SQL at all. It only picks from a list I allow and normal code does the rest. I wrote test questions for it and measured. On the main set it got 46 of 47. The ones it gets wrong are in the README too.
 
 ![Aurora Asistan answering a question about sales with the query behind it](https://raw.githubusercontent.com/rildir/aurora-asistan/main/docs/media/aurora-demo.gif?v=4)
 
-[Code and measurements](https://github.com/rildir/aurora-asistan)
+The clip is translated to English, the real thing speaks Turkish.
+
+[Code and the measurements](https://github.com/rildir/aurora-asistan)
 
 ### Ecelon Station
 
-A local control room for Claude Code. Each project gets its own team of agents and you can watch them work in a small 3D office. The part I care about most is that it compares the code with the spec document. If the doc says something is done, a different agent has to prove it with real code or a test.
+A control room for Claude Code that runs on your own machine. Every project gets a team of agents. When one of them says a task is done, a different agent has to prove it against the spec with real code or a test. You can also watch them work in a small 3D office.
 
 ![Ecelon Station](https://raw.githubusercontent.com/rildir/ecelon-station/main/docs/media/hero.gif)
 
@@ -28,16 +28,16 @@ A local control room for Claude Code. Each project gets its own team of agents a
 
 ### PageEraser
 
-A Chrome extension for removing the parts of a page you don't want, like cookie bars and popups. Click an element and it's gone, and it stays gone next time. It also has a few tools I use at work, like a layout x-ray and a design overlay for pixel checks. Plain JavaScript on Manifest V3, no account, no tracking.
+A Chrome extension. You click the part of a page you don't want (cookie bar, popup, whatever) and it's gone, also the next time you visit. I added a few things I need at work as well, like a layout x-ray and an overlay to compare the page with the design. Plain JavaScript, no account, nothing tracked.
 
 [Chrome Web Store](https://chromewebstore.google.com/detail/maiancbfenacpjnekhdeakfbacoalkid) · [Code](https://github.com/rildir/PageEraser)
 
 ### CAPYTAN
 
-A 2D roguelike I'm making with a friend in Godot. You play as a capybara with an orange on her head, in a hotel full of ghosts, drawn like an old 1930s cartoon. It runs in the browser, on phones too, and a Steam demo is next.
+A 2D roguelike a friend and I are making in Godot. You are a capybara with an orange on her head, in a hotel full of ghosts, and it looks like a 1930s cartoon. You can play it in the browser, on a phone too. Steam demo is next.
 
-[Play it in the browser](https://rildir.github.io/capytan/)
+[Play it](https://rildir.github.io/capytan/)
 
 ### Say hi
 
-[LinkedIn](https://www.linkedin.com/in/recep-ildir) · [ecelon.dev](https://ecelon.dev)
+ahmetrecepildir@gmail.com · [LinkedIn](https://www.linkedin.com/in/recep-ildir) · [ecelon.dev](https://ecelon.dev)
