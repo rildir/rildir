@@ -10,7 +10,7 @@ Ask a company's records and its written rules a question in Turkish. The answer 
 
 - The model never writes SQL. It picks a plan from a fixed list, and code checks the plan and builds the query.
 - 46 of 47 data questions answered right, and 140 of 141 questions sent down the right path. I wrote the question sets myself, and the README lists what it still gets wrong.
-- Python, FastAPI, SQLite, Ollama. 224 tests, strict mypy, CI, and it starts with one Docker command.
+- Python, FastAPI, SQLite, Ollama or any OpenAI-compatible server. Over 220 tests, strict mypy, CI, and it starts with one Docker command.
 
 ![Aurora Asistan answering a question about sales with the query behind it](https://raw.githubusercontent.com/rildir/aurora-asistan/main/docs/media/aurora-demo.gif?v=3)
 
